@@ -429,6 +429,8 @@ static const CGFloat kTOCropViewControllerToolbarHeight = 44.0f;
 - (void)viewSafeAreaInsetsDidChange
 {
     [super viewSafeAreaInsetsDidChange];
+    self.toolbar.frame = [self frameForToolbarWithVerticalLayout:self.verticalLayout];
+    self.cropView.frame = [self frameForCropViewWithVerticalLayout:self.verticalLayout];
     [self adjustCropViewInsets];
     [self adjustToolbarInsets];
 }
